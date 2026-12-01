@@ -250,18 +250,31 @@ main {
  .station.active {
     position: sticky;
     top: 0;
-    bottom: 12;
+    bottom: 12px;
     z-index: 20;
-    background: var(--bg-1);
+    /* Фон чуть подсвечивается акцентом на пиках баса */
+    background: color-mix(in srgb, var(--bg-1) calc(100% - 18% * var(--pulse)), var(--accent));
     border-color: var(--accent);
-    --pulse: 1;
+    --pulse: 0; /* Базовое состояние без баса */
+    
     box-shadow:
-        0 0 0 1px var(--accent),
-        0 0 calc(6px + 34px * var(--pulse)) var(--accent),
-        0 0 calc(20px + 60px * var(--pulse)) color-mix(in srgb, var(--accent) 30%, transparent),
+        /* Четкий контур, который утолщается в такт басу */
+        0 0 0 calc(1px + 2px * var(--pulse)) var(--accent),
+        /* Внутреннее свечение (очень заметно для глаза) */
+        inset 0 0 calc(25px * var(--pulse)) color-mix(in srgb, var(--accent) calc(45% * var(--pulse)), transparent),
+        /* Основное внешнее неоновое свечение с динамической яркостью */
+        0 0 calc(8px + 32px * var(--pulse)) color-mix(in srgb, var(--accent) calc(25% + 75% * var(--pulse)), transparent),
+        /* Широкий ореол */
+        0 0 calc(16px + 50px * var(--pulse)) color-mix(in srgb, var(--accent) calc(55% * var(--pulse)), transparent),
+        /* Тень для объема */
         0 8px 24px rgba(0,0,0,.4);
-    transform: scale(1.02);
-    padding: 16px 16px;
+        
+    /* Карточка слегка «дышит» (увеличивается от 1.02 до 1.045) */
+    transform: scale(calc(1.02 + 0.025 * var(--pulse)));
+    /* Ускоряем реакцию, чтобы CSS не «съедал» резкие удары бочки */
+    transition: transform 0.06s ease-out, background 0.06s ease-out;
+    will-change: transform, box-shadow;
+    padding: 16px;
 }
    .station-logo {
     width: 42px; height: 42px;
