@@ -252,28 +252,27 @@ main {
     top: 0;
     bottom: 12px;
     z-index: 20;
-    /* Фон чуть подсвечивается акцентом на пиках баса */
-    background: color-mix(in srgb, var(--bg-1) calc(100% - 18% * var(--pulse)), var(--accent));
+    /* Фон чуть подсвечивается акцентом на пиках баса (если не нужно — верните просто var(--bg-1)) */
+    background: color-mix(in srgb, var(--bg-1) calc(100% - 14% * var(--pulse)), var(--accent));
     border-color: var(--accent);
-    --pulse: 0; /* Базовое состояние без баса */
+    --pulse: 0;
     
     box-shadow:
-        /* Четкий контур, который утолщается в такт басу */
+        /* Четкий контур, который утолщается в такт басу (от 1px до 3px) */
         0 0 0 calc(1px + 2px * var(--pulse)) var(--accent),
-        /* Внутреннее свечение (очень заметно для глаза) */
-        inset 0 0 calc(25px * var(--pulse)) color-mix(in srgb, var(--accent) calc(45% * var(--pulse)), transparent),
-        /* Основное внешнее неоновое свечение с динамической яркостью */
-        0 0 calc(8px + 32px * var(--pulse)) color-mix(in srgb, var(--accent) calc(25% + 75% * var(--pulse)), transparent),
-        /* Широкий ореол */
-        0 0 calc(16px + 50px * var(--pulse)) color-mix(in srgb, var(--accent) calc(55% * var(--pulse)), transparent),
-        /* Тень для объема */
+        /* Внутреннее свечение по краям карточки */
+        inset 0 0 calc(24px * var(--pulse)) color-mix(in srgb, var(--accent) calc(45% * var(--pulse)), transparent),
+        /* Основное внешнее неоновое свечение: расширяется от 6px до 42px и меняет яркость */
+        0 0 calc(6px + 36px * var(--pulse)) color-mix(in srgb, var(--accent) calc(20% + 80% * var(--pulse)), transparent),
+        /* Широкий мягкий ореол */
+        0 0 calc(14px + 55px * var(--pulse)) color-mix(in srgb, var(--accent) calc(55% * var(--pulse)), transparent),
+        /* Базовая тень для объема */
         0 8px 24px rgba(0,0,0,.4);
         
-    /* Карточка слегка «дышит» (увеличивается от 1.02 до 1.045) */
-    transform: scale(calc(1.02 + 0.025 * var(--pulse)));
-    /* Ускоряем реакцию, чтобы CSS не «съедал» резкие удары бочки */
-    transition: transform 0.06s ease-out, background 0.06s ease-out;
-    will-change: transform, box-shadow;
+    /* Фиксированный масштаб: карточка и логотип внутри стоят на месте */
+    transform: scale(1.02);
+    transition: background 0.06s ease-out;
+    will-change: box-shadow;
     padding: 16px;
 }
    .station-logo {
