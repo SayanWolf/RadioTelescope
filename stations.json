@@ -76,19 +76,12 @@
       "country": "US",
       "stream": "https://content.audioaddict.com/prd/4/9/3/e/c/ee3ab71d06e93201070a5ec26a04a311740.mp4?purpose=playback&audio_token=0edeb19dceb1fb4865fc45c5a09dfbf6&network=jazzradio&device=chrome_158_windows_10&ip=176.119.21.68&ip_type=4&country_code=RU&channel_id=283&routine_id=271&exp=2026-12-04T02%3A13%3A05Z&auth=0d1fa220b67a6f000658c1c76b0469372b39145d"
     },
-    {
-      "n": "HearMe - Classic Hard Rock",
-      "note": "Классический хард-рок",
-      "genre": "Рок",
-      "country": "GB",
-      "stream": "https://radio.hearme.fm:8250/stream"
-    },
-    {
+     {
       "n": "СВОЁFM | DEEP RADIO",
-      "note": "Пока не работает :) Deep House без рекламы — круглосуточный прямой эфир",
+      "note": "Deep House без рекламы — круглосуточный прямой эфир",
       "genre": "Электронная",
       "country": "RU",
-      "stream": "https://getradio.me"
+      "stream": "https://h.getradio.me/svoefm/hls.m3u8"
     },
     {
       "n": "Радио Фейхоа",
