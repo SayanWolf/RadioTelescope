@@ -2,14 +2,15 @@
   "categories": [
     "Все станции",
     "Избранное",
+    "Гитара",
     "Электронная",
     "Рок",
-    "Jazz",
+    "Джаз",
     "Чилаут",
-    "Classical",
+    "Классика",
     "Кантри",
     "Этника",
-        "Каверы"
+    "Каверы"
   ],
   "stations": [
     {
@@ -25,6 +26,13 @@
       "genre": "Этника",
       "country": "IN",
       "stream": "https://5.restream.one/1456_1"
+    },
+       {
+      "n": "Yo! Punjabi Radio",
+      "note": "Индия - pop, bhangra, indian, punjabi, hits",
+      "genre": "Этника",
+      "country": "IN",
+      "stream": "https://22273.live.streamtheworld.com/YPB_PUJ_PSTAAC.aac"
     },
     {
       "n": "NTS - Expansions",
@@ -50,7 +58,7 @@
     {
       "n": "Jazz Radio - Afro Jazz",
       "note": "Афро-джаз из Франции",
-      "genre": "Jazz",
+      "genre": "Джаз",
       "country": "FR",
       "stream": "https://jazz-radio-afro.ice.infomaniak.ch/jazz-radio-afro.mp3"
     },
@@ -78,7 +86,7 @@
     {
       "n": "Baku Jazz Radio",
       "note": "Джаз из Баку: сочетание классического звучания и азербайджанских музыкальных традиций",
-      "genre": "Jazz",
+      "genre": "Джаз",
       "country": "AZ",
       "stream": "https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3"
     },
@@ -208,10 +216,52 @@
       "country": "RU",
       "stream": "https://montecarlo.hostingradio.ru/montecarlo96.aacp"
     },
+      {
+      "n": "Calm Classical",
+      "note": "Ambient",
+      "genre": "Классика",
+      "country": "IN",
+      "stream": "https://nl4.mystreaming.net/uber/calmclassical/icecast.audio"
+    },
+      {
+      "n": "Каприз - Акустическая гитара",
+      "note": "Шикарная живая гитарная музыка!",
+      "genre": "Гитара",
+      "country": "RU",
+      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2F79.120.39.202%3A8000%2Facousticguitar"
+    },
+     {
+      "n": "GuitarWorld",
+      "note": "Рок, металл, альтернатива, панк",
+      "genre": "Гитара",
+      "country": "US",
+      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2Fguitarworld.stream.laut.fm%2Fguitarworld%3Ft302%3D2020-05-22_12-28-26%26uuid%3Da1908870-a9a6-4d30-86c0-23c9db6571f7"
+    },
+      {
+      "n": "CalmRadio.com",
+      "note": "Solo Piano & Guitar",
+      "genre": "Гитара",
+      "country": "CA",
+      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2Fstreams.calmradio.com%3A30228%2Fstream"
+    },
+ {
+      "n": "Rádio Guitarra Brasileira",
+      "note": "Неистовые бразильские ритмы",
+      "genre": "Гитара",
+      "country": "RU",
+      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2F79.120.39.202%3A8000%2Facousticguitar"
+    },
+   {
+      "n": "Guitargalaxy",
+      "note": "Гитарный фолк, классика",
+      "genre": "Гитара",
+      "country": "US",
+      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2Fguitargalaxy.stream.laut.fm%2Fguitargalaxy"
+    },
     {
       "n": "Radio Cafe",
       "note": "Джаз, босса-нова и лёгкая музыка для кофе",
-      "genre": "Jazz",
+      "genre": "Джаз",
       "country": "RU",
       "stream": "https://cafe.amgradio.ru/cafe.aacp"
     },
