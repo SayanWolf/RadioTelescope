@@ -235,28 +235,28 @@
       "note": "Рок, металл, альтернатива, панк",
       "genre": "Гитара",
       "country": "US",
-      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2Fguitarworld.stream.laut.fm%2Fguitarworld%3Ft302%3D2020-05-22_12-28-26%26uuid%3Da1908870-a9a6-4d30-86c0-23c9db6571f7"
+      "stream": "https://radio-proxy-navy.vercel.app/api/stream?url=http%3A%2F%2Fguitarworld.stream.laut.fm%2Fguitarworld%3Ft302%3D2020-05-22_12-28-26%26uuid%3Da1908870-a9a6-4d30-86c0-23c9db6571f7"
     },
       {
       "n": "CalmRadio.com",
       "note": "Solo Piano & Guitar",
       "genre": "Гитара",
       "country": "CA",
-      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2Fstreams.calmradio.com%3A30228%2Fstream"
+      "stream": "https://radio-proxy-navy.vercel.app/api/stream?url=http%3A%2F%2Fstreams.calmradio.com%3A30228%2Fstream"
     },
  {
       "n": "Rádio Guitarra Brasileira",
       "note": "Неистовые бразильские ритмы",
       "genre": "Гитара",
       "country": "RU",
-      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2F79.120.39.202%3A8000%2Facousticguitar"
+      "stream": "https://radio-proxy-navy.vercel.app/api/stream?url=http%3A%2F%2F79.120.39.202%3A8000%2Facousticguitar"
     },
    {
       "n": "Guitargalaxy",
       "note": "Гитарный фолк, классика",
       "genre": "Гитара",
       "country": "US",
-      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2Fguitargalaxy.stream.laut.fm%2Fguitargalaxy"
+      "stream": "https://radio-proxy-navy.vercel.app/api/stream?url=http%3A%2F%2Fguitargalaxy.stream.laut.fm%2Fguitargalaxy"
     },
     {
       "n": "Radio Cafe",
