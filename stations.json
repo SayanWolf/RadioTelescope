@@ -228,7 +228,7 @@
       "note": "Шикарная живая гитарная музыка!",
       "genre": "Гитара",
       "country": "RU",
-      "stream": "https://radioly.app/api/stream?url=http%3A%2F%2F79.120.39.202%3A8000%2Facousticguitar"
+      "stream": "https://radio-proxy-navy.vercel.app/api/stream?url=http%3A%2F%2F79.120.39.202%3A8000%2Facousticguitar"
     },
      {
       "n": "GuitarWorld",
