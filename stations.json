@@ -132,14 +132,7 @@
       "country": "RU",
       "stream": "https://hls-01-gpm.hostingradio.ru/romantika495/playlist.m3u8"
     },
-    {
-      "n": "SomaFM: Covers",
-      "note": "Только кавер-версии: знакомые хиты в неожиданных, редких и авторских аранжировках",
-      "genre": "Каверы",
-      "country": "US",
-      "stream": "https://ice5.somafm.com/covers-128-mp3"
-    },
-    {
+      {
       "n": "MANGORADIO",
       "note": "Немецкое веб-радио из Майнца: современные чартовые хиты, поп и танцевальная музыка нон-стоп",
       "genre": "Электронная",
