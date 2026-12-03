@@ -63,6 +63,20 @@
       "stream": "https://jazz-radio-afro.ice.infomaniak.ch/jazz-radio-afro.mp3"
     },
     {
+      "n": "Gypsy Jazz",
+      "note": "Искрящийся джазовый коктейль на цыганских аккордах!",
+      "genre": "Джаз",
+      "country": "US",
+      "stream": "https://content.audioaddict.com/prd/6/1/3/b/4/1b9dc60d3ff6989a0b0fb00c69a661d8e4a.mp4?purpose=playback&audio_token=0edeb19dceb1fb4865fc45c5a09dfbf6&network=jazzradio&device=chrome_158_windows_10&ip=176.119.21.68&ip_type=4&country_code=RU&channel_id=113&routine_id=268&exp=2026-12-04T02%3A19%3A02Z&auth=6e3098042b63f397fd455f40f3a09962f8a5ca1d"
+    },
+     {
+      "n": "Holiday Smooth Jazz",
+      "note": "Предновогодний мягий джаз. Пхнет ёлкой!",
+      "genre": "Джаз",
+      "country": "US",
+      "stream": "https://content.audioaddict.com/prd/4/9/3/e/c/ee3ab71d06e93201070a5ec26a04a311740.mp4?purpose=playback&audio_token=0edeb19dceb1fb4865fc45c5a09dfbf6&network=jazzradio&device=chrome_158_windows_10&ip=176.119.21.68&ip_type=4&country_code=RU&channel_id=283&routine_id=271&exp=2026-12-04T02%3A13%3A05Z&auth=0d1fa220b67a6f000658c1c76b0469372b39145d"
+    },
+    {
       "n": "HearMe - Classic Hard Rock",
       "note": "Классический хард-рок",
       "genre": "Рок",
