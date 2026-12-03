@@ -1640,6 +1640,51 @@ if ('serviceWorker' in navigator) {
     navigator.serviceWorker.register('./service-worker.js').catch(err => console.warn('SW:', err));
   });
 }
+  if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js').catch(err => console.warn('SW:', err));
+  });
+}
+
+// Защита от 5-минутного обрыва потока (автопереподключение)
+(function() {
+  const audio = document.querySelector('audio');
+  if (!audio) return;
+
+  let userPaused = false;
+  let reconnectTimer = null;
+
+  audio.addEventListener('pause', () => {
+    if (!audio.ended) userPaused = true;
+  });
+
+  audio.addEventListener('play', () => {
+    userPaused = false;
+  });
+
+  function reconnectStream() {
+    if (userPaused || !audio.src) return;
+    clearTimeout(reconnectTimer);
+
+    reconnectTimer = setTimeout(() => {
+      if (!userPaused && audio.src) {
+        const currentSrc = audio.src;
+        audio.src = '';
+        audio.src = currentSrc;
+        audio.load();
+        audio.play().catch(() => {});
+      }
+    }, 1000);
+  }
+
+  audio.addEventListener('ended', reconnectStream);
+  audio.addEventListener('error', reconnectStream);
+  audio.addEventListener('stalled', reconnectStream);
+})();
+</script>
+</body>
+</html>
+
 </script>
 </body>
 </html>
