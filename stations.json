@@ -81,7 +81,7 @@
       "note": "Классический хард-рок",
       "genre": "Рок",
       "country": "GB",
-      "stream": "https://radio-proxy.wolfsayan.workers.dev/"
+      "stream": "https://radio-proxy.wolfsayan.workers.dev/?url=https://radio.hearme.fm:8250/stream"
     },
     {
       "n": "СВОЁFM | DEEP RADIO",
